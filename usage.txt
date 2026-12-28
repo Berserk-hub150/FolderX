@@ -1,0 +1,6 @@
+folderx list
+folderx add <Folder>
+folderx search <Query>
+folderx open <Folder>
+folderx dialog <Folder>
+folderx forget <Folder>
